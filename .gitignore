@@ -1,0 +1,6 @@
+build/
+dist/
+target/
+misiones.json
+misiones_alto_presupuesto.txt
+*.class
